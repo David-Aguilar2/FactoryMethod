@@ -1,0 +1,15 @@
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\bin\Debug\net10.0\FactoryMethodVehculos.exe
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\bin\Debug\net10.0\FactoryMethodVehculos.deps.json
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\bin\Debug\net10.0\FactoryMethodVehculos.runtimeconfig.json
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\bin\Debug\net10.0\FactoryMethodVehculos.dll
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\bin\Debug\net10.0\FactoryMethodVehculos.pdb
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\obj\Debug\net10.0\FactoryMethodVehculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\obj\Debug\net10.0\FactoryMethodVehculos.AssemblyInfoInputs.cache
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\obj\Debug\net10.0\FactoryMethodVehculos.AssemblyInfo.cs
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\obj\Debug\net10.0\FactoryMethodVehculos.csproj.CoreCompileInputs.cache
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\obj\Debug\net10.0\FactoryMethodVehculos.sourcelink.json
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\obj\Debug\net10.0\FactoryMethodVehculos.dll
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\obj\Debug\net10.0\refint\FactoryMethodVehculos.dll
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\obj\Debug\net10.0\FactoryMethodVehculos.pdb
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\obj\Debug\net10.0\FactoryMethodVehculos.genruntimeconfig.cache
+C:\Users\david\Documents\Programacion\C#\unab\FactoryMethodVehculos\FactoryMethodVehculos\obj\Debug\net10.0\ref\FactoryMethodVehculos.dll
